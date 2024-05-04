@@ -17,7 +17,7 @@ An example of how a cards spreadsheet should look:
 ![Spreadsheet Example](spreadsheet_example.png)
 
 &nbsp;
-## Pictures inside cards:
+## Pictures inside cards
 If your cards have pictures in them (for example, if it's a creature card and you want to put a picture of an Orc inside it), that picture must be placed inside the CardPictures folder, and the full name of the picture (for example: org.jpg) needs to be written in the csv in the row of the relevant card.
 Refer to the spreadsheet example image above.
 
@@ -25,7 +25,7 @@ Refer to the spreadsheet example image above.
 The pictures which will be inside the cards have to be smaller than the cards. That is - they need to be contained inside the card. So if the picture is wider or taller than the card, the program will not be able to use it properly and will likely crash.
 
 &nbsp;
-## Stats inside cards:
+## Stats inside cards
 Default available status types:
 - HP
 - DEF
@@ -38,7 +38,7 @@ Default available status types:
 Accepts custom input as well.
 
 &nbsp;
-## Configurations:
+## Configurations
 Once you have gone through the command prompt questions, you will get to the main meat of the program - the visual card configuration.
 Here you will have two windows open - the card preview, and the card settings. You can play around with the various trackbars in the card settings window to get to the exact way you want your card to look.
 
