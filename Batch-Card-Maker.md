@@ -1,3 +1,4 @@
+## How it works
 > [!NOTE]
 Preferred card dimensions: **1400 pixels tall and 1000 pixels wide** but they can be any size you want.
 
