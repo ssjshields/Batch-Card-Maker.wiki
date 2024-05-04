@@ -14,7 +14,7 @@ The additional columns can be used to store additional info - such as Stats, if 
 If you don't want to use any card types - simply put minus signs (-) inside the second and third column fields on every row.
 
 An example of how a cards spreadsheet should look:
-![Spreadsheet Example](spreadsheet_example.png)
+![image](https://github.com/ssjshields/Batch-Card-Maker/assets/88489119/6c6ee18b-dd58-4e9a-a3d1-23ae6e864b68)
 
 &nbsp;
 ## Pictures inside cards
